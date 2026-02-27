@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Inlet Cloud</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0f172a;
+    color:white;
+}
+header{
+    background:#020617;
+    padding:18px;
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+}
+.search-box{
+    text-align:center;
+    padding:20px;
+}
+.search-box input{
+    width:60%;
+    padding:10px;
+    border-radius:8px;
+    border:none;
+}
+.search-box button{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    background:#38bdf8;
+    font-weight:bold;
+    cursor:pointer;
+}
+.grid{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+}
+.card{
+    background:#1e293b;
+    padding:25px;
+    width:170px;
+    text-align:center;
+    border-radius:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+.card:hover{
+    background:#334155;
+    transform:scale(1.05);
+}
+footer{
+    text-align:center;
+    padding:15px;
+    background:#020617;
+    font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+INLET CLOUD
+</header>
+
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search the web...">
+    <button onclick="searchWeb()">Search</button>
+</div>
+
+<div class="grid">
+    <div class="card" onclick="openSite('https://www.roblox.com')">
+        🎮 Roblox
+    </div>
+
+    <div class="card" onclick="openSite('https://now.gg')">
+        ☁️ Now.gg
+    </div>
+
+    <div class="card" onclick="openSite('https://www.youtube.com')">
+        📺 YouTube
+    </div>
+</div>
+
+<footer>
+© 2026 inlet.ko.h.com
+</footer>
+
+<script>
+function searchWeb(){
+    let query=document.getElementById("searchInput").value;
+    window.open("https://duckduckgo.com/?q="+encodeURIComponent(query), "_blank");
+}
+
+function openSite(url){
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
